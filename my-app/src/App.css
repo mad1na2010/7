@@ -1,0 +1,89 @@
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background: #ffffff;
+  color: #111;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 40px;
+  border-bottom: 1px solid #eee;
+  background: white;
+  position: sticky;
+  top: 0;
+}
+
+.links a {
+  margin-left: 20px;
+  font-weight: 500;
+}
+
+.links a.active {
+  color: #2563eb;
+}
+.container {
+  text-align: center;
+  padding: 80px 20px;
+}
+
+h1 {
+  font-size: 42px;
+}
+
+.buttons button {
+  margin: 10px;
+  padding: 12px 20px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+}
+
+.buttons button {
+  background: #2563eb;
+  color: white;
+}
+
+.buttons .outline {
+  background: transparent;
+  border: 1px solid #ccc;
+  color: black;
+}
+.stats {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin-top: 40px;
+}
+
+.stats div {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.stats span {
+  display: block;
+  font-size: 14px;
+  color: gray;
+}
+.skills {
+  width: 400px;
+  margin: auto;
+}
+
+.bar {
+  height: 8px;
+  background: #eee;
+  border-radius: 5px;
+}
+
+.bar div {
+  height: 100%;
+  background: #2563eb;
+  border-radius: 5px;
+}

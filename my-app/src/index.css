@@ -1,0 +1,77 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #fff;
+  color: #111;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 40px;
+  border-bottom: 1px solid #eee;
+}
+
+.links a {
+  margin-left: 20px;
+}
+
+.container {
+  padding: 60px;
+  text-align: left;
+}
+
+.buttons button {
+  margin: 10px;
+  padding: 10px 20px;
+  border: none;
+  background: black;
+  color: white;
+}
+
+.buttons .outline {
+  background: transparent;
+  border: 1px solid black;
+  color: black;
+}
+
+.stats {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin-top: 40px;
+}
+
+.skills {
+  margin-top: 50px;
+}
+
+.bar {
+  background: #eee;
+  height: 8px;
+  margin-bottom: 15px;
+}
+
+.bar div {
+  height: 100%;
+  background: black;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.card {
+  border: 1px solid #eee;
+  padding: 20px;
+}
+
+.form input,
+.form textarea {
+  display: block;
+  width: 300px;
+  margin: 10px auto;
+  padding: 10px;
+}
